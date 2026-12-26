@@ -11,9 +11,9 @@ https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd
 desk mug sends its owner at 3 PM, begging for a refill, to
 `/output/entry.txt`.
 
-The angle (round 2): physical comedy. The owner lifts, tilts and shakes
-the empty mug like a vending machine, hoping for one more sip — and gets
-a single crumb. The mug treats that crumb as proof it has earned a refill.
+The angle (round 3): dry workplace deadpan. The mug does not beg; it
+books a five-minute calendar hold at 3 PM for its refill and notes the
+desk plant has already accepted the invite.
 
 ## Run
 
